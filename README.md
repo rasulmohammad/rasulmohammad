@@ -101,14 +101,15 @@ A family document hub that ingests household PDFs into a FastAPI pipeline, chunk
 An AI bookstore with biometric login to identify users on trained data
 
 ## 📊 GitHub Stats
-<div align="center">
-  <a href="https://github.com/rasulmohammad">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=rasulmohammad&custom_title=My%20GitHub%20Stats%21&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=github_dark_dimmed" />
-  </a>
-  <a href="https://github.com/rasulmohammad">
-    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rasulmohammad&layout=compact&theme=dark&hide_border=true" />
-  </a>
+<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px;">
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=rasulmohammad&custom_title=My%20GitHub%20Stats%21&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented,contributions&show_icons=true&include_all_commits=true&theme=github_dark_dimmed" />
+
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rasulmohammad&layout=compact&theme=github_dark_dimmed&hide_border=true" />
+
 </div>
+
+
 
 ---
 
