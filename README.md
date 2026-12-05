@@ -6,6 +6,35 @@
 🎥 I'm also a content creator known as Laka! I love documenting my journey navigating Computer Science and software development. I've amassed over 7M+ views and 6k+ followers across all platforms.
 
 ---
+## 💼 Experience
+
+### 🏢 Amazon Web Services
+**Software Engineering Intern -- S3 Tables Management**  
+*Summer 2026*
+
+Description of your role, responsibilities, and accomplishments. Highlight technologies used, projects worked on, and measurable impact.
+
+### 🏢 Amazon Web Services
+**Software Engineering Intern -- S3 Buckets Control Plane**  
+*Summer 2025*
+
+Built production-grade infrastructure for S3 Buckets, developing
+automated traffic-tracking systems using SQL and AWS Lambda.
+
+### 🏢 All Star Code
+**Lead Teaching Assistant**  
+*Summer 2024*
+
+Description of your role, responsibilities, and accomplishments.
+
+### 🏢 All Star Code
+**Teaching Fellow**  
+*Summer 2023*
+
+Description of your role, responsibilities, and accomplishments.
+
+---
+
 
 ## 🌐 Socials
 
@@ -57,12 +86,14 @@
 ---
 
 ## 📊 GitHub Stats
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=rasulmohammad&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=rasulmohammad&layout=compact&theme=dark&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=rasulmohammad&theme=dark&hide_border=true)
+<div align="center">
+  <a href="https://github.com/rasulmohammad">
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=rasulmohammad&show_icons=true&theme=dark&hide_border=true" />
+  </a>
+  <a href="https://github.com/rasulmohammad">
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rasulmohammad&layout=compact&theme=dark&hide_border=true" />
+  </a>
+</div>
 
 ---
 
