@@ -1,4 +1,11 @@
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Rasul+%F0%9F%91%8B;Computer+Science+Student+%40+CCNY;Building+Scalable+Systems+%26+Cool+Things;Exploring+Cloud%2C+Distributed+Systems+%26+AI" alt="Typing SVG" />
+  </a>
+</div>
+
 # 👋 Hey, I'm Rasul!
+
 Some things about me: 
 
 💻 Computer Science student at CCNY (Junior)
