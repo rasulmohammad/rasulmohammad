@@ -6,38 +6,9 @@
 
 🚀 Previously built production systems at Amazon Web Services for S3 Buckets + S3 Tables
 
-🎥 I'm also a content creator known as Laka! I love documenting my journey navigating Computer Science and software development. I've amassed over 7M+ views and 6k+ followers across all platforms.
+🎥 Amassed over 7M+ views and 6k+ followers on my content creation account (@Lakaa)! I love documenting my journey navigating Computer Science and software development. 
 
 ---
-## 💼 Experience
-
-### ☁️ Amazon Web Services
-**Software Engineering Intern (S3 Tables Management)**  
-*Summer 2026*
-
-Developed and optimized Java-based billing infrastructure for S3 Tables, modernizing data processing architecture to improve scalability and throughput.
-
-### ☁️ Amazon Web Services
-**Software Engineering Intern (S3 Buckets Control Plane)**  
-*Summer 2025*
-
-Built production-grade infrastructure for S3 buckets and developed automated traffic-tracking systems.
-
-### 🌟 All Star Code
-**Lead Teaching Assistant**  
-*Summer 2024*
-
-Instructed underrepresented students on the fundamentals of Node.js, HTML/CSS, Firebase, and RESTful APIs.
-
-### 🌟 All Star Code
-**Teaching Fellow**  
-*Summer 2023*
-
-Instructed underrepresented students on the fundamentals of Node.js, HTML/CSS, Firebase, and RESTful APIs, but this time, as a beginner teacher!
-
----
-
-
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rasulmohammad/)
@@ -87,18 +58,49 @@ Instructed underrepresented students on the fundamentals of Node.js, HTML/CSS, F
 
 ---
 
+## 💼 Experience
+
+### ☁️ Amazon Web Services
+**Software Engineering Intern (S3 Tables Management)**  
+*Summer 2026*
+
+Developed and optimized Java-based billing infrastructure for S3 Tables, modernizing data processing architecture to improve scalability and throughput.
+
+### ☁️ Amazon Web Services
+**Software Engineering Intern (S3 Buckets Control Plane)**  
+*Summer 2025*
+
+Built production-grade infrastructure for S3 buckets and developed automated traffic-tracking systems.
+
+### 🌟 All Star Code
+**Lead Teaching Assistant**  
+*Summer 2024*
+
+Instructed underrepresented students on the fundamentals of Node.js, HTML/CSS, Firebase, and RESTful APIs.
+
+### 🌟 All Star Code
+**Teaching Fellow**  
+*Summer 2023*
+
+Instructed underrepresented students on the fundamentals of Node.js, HTML/CSS, Firebase, and RESTful APIs, but this time, as a beginner teacher!
+
+---
+
 ## 🚀 Projects
 ### GoJobs
 **Technologies:** Go, standard library, WAL, failure modes
+
 A durable producer/consumer task queue built from scratch in Go, backed by a write-ahead log for crash-safe, effectively-once delivery, with retries, dead-letter and priority queues, and zero external dependencies.
 
 ### FamilyOS
 **Technologies:** Python, React, TypeScript, Vectorize
+
 A family document hub that ingests household PDFs into a FastAPI pipeline, chunks and embeds them with LangChain / OpenAI into Supabase for semantic search
 
 ### Smart Bookstore
 **Technologies:** Python, PyTorch, Ultralytics YOLOv8, librosa, NumPy, pywebview, pytest, ruff
-A local AI bookstore with biometric login to identify users on trained data
+
+An AI bookstore with biometric login to identify users on trained data
 
 ---
 ## 📊 GitHub Stats
