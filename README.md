@@ -1,37 +1,39 @@
 # 👋 Hey, I'm Rasul!
 
 💻 Computer Science student at CCNY (Junior)
+
 ☁️ Interested in backend development, distributed systems, cloud computing, and infrastructure.
+
 🚀 Previously built production systems at Amazon Web Services for S3 Buckets + S3 Tables
+
 🎥 I'm also a content creator known as Laka! I love documenting my journey navigating Computer Science and software development. I've amassed over 7M+ views and 6k+ followers across all platforms.
 
 ---
 ## 💼 Experience
 
-### 🏢 Amazon Web Services
-**Software Engineering Intern -- S3 Tables Management**  
+### ☁️ Amazon Web Services
+**Software Engineering Intern (S3 Tables Management)**  
 *Summer 2026*
 
-Description of your role, responsibilities, and accomplishments. Highlight technologies used, projects worked on, and measurable impact.
+Developed and optimized Java-based billing infrastructure for S3 Tables, modernizing data processing architecture to improve scalability and throughput.
 
-### 🏢 Amazon Web Services
-**Software Engineering Intern -- S3 Buckets Control Plane**  
+### ☁️ Amazon Web Services
+**Software Engineering Intern (S3 Buckets Control Plane)**  
 *Summer 2025*
 
-Built production-grade infrastructure for S3 Buckets, developing
-automated traffic-tracking systems using SQL and AWS Lambda.
+Built production-grade infrastructure for S3 buckets and developed automated traffic-tracking systems.
 
-### 🏢 All Star Code
+### 🌟 All Star Code
 **Lead Teaching Assistant**  
 *Summer 2024*
 
-Description of your role, responsibilities, and accomplishments.
+Instructed underrepresented students on the fundamentals of Node.js, HTML/CSS, Firebase, and RESTful APIs.
 
-### 🏢 All Star Code
+### 🌟 All Star Code
 **Teaching Fellow**  
 *Summer 2023*
 
-Description of your role, responsibilities, and accomplishments.
+Instructed underrepresented students on the fundamentals of Node.js, HTML/CSS, Firebase, and RESTful APIs, but this time, as a beginner teacher!
 
 ---
 
@@ -85,6 +87,20 @@ Description of your role, responsibilities, and accomplishments.
 
 ---
 
+## 🚀 Projects
+### GoJobs
+**Technologies:** Go, standard library, WAL, failure modes
+A durable producer/consumer task queue built from scratch in Go, backed by a write-ahead log for crash-safe, effectively-once delivery, with retries, dead-letter and priority queues, and zero external dependencies.
+
+### FamilyOS
+**Technologies:** Python, React, TypeScript, Vectorize
+A family document hub that ingests household PDFs into a FastAPI pipeline, chunks and embeds them with LangChain / OpenAI into Supabase for semantic search
+
+### Smart Bookstore
+**Technologies:** Python, PyTorch, Ultralytics YOLOv8, librosa, NumPy, pywebview, pytest, ruff
+A local AI bookstore with biometric login to identify users on trained data
+
+---
 ## 📊 GitHub Stats
 <div align="center">
   <a href="https://github.com/rasulmohammad">
