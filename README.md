@@ -103,7 +103,7 @@ An AI bookstore with biometric login to identify users on trained data
 ## 📊 GitHub Stats
 <div align="center">
   <a href="https://github.com/rasulmohammad">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=rasulmohammad&show_icons=true&theme=dark&hide_border=true&show=contributions" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=rasulmohammad&custom_title=My%20GitHub%20Stats%21&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=github_dark_dimmed" />
   </a>
   <a href="https://github.com/rasulmohammad">
     <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rasulmohammad&layout=compact&theme=dark&hide_border=true" />
