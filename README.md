@@ -1,4 +1,5 @@
 # 👋 Hey, I'm Rasul!
+Some things about me: 
 
 💻 Computer Science student at CCNY (Junior)
 
@@ -7,6 +8,10 @@
 🚀 Previously built production systems at Amazon Web Services for S3 Buckets + S3 Tables
 
 🎥 Amassed over 7M+ views and 6k+ followers on my content creation account (@Lakaa)! I love documenting my journey navigating Computer Science and software development. 
+
+What started with building my first gaming PC — plugging in 16GB of RAM and desperately trying to squeeze the 8-pin CPU cable into the top of my motherboard — gradually grew into a passion for software and IoT. I was fascinated by how democratized technology felt: I could build something meaningful and make a real impact from the very desk where that first PC sat. That curiosity kept me building.
+
+Along the way, I found another way to share that passion: creating videos on TikTok. It gave me an opportunity to connect with an audience through a medium beyond software, and I found that just as fulfilling as building things myself. If you'd like to follow along or keep in touch, my socials are below! I don't plan on slowing down pursuing both passions anytime soon :)
 
 ## 🌐 Socials
 
